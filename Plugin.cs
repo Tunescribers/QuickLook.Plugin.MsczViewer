@@ -1,10 +1,10 @@
-// QuickLook.Plugin.MsczViewer v6
+// QuickLook.Plugin.MsczViewer v1.0.0
 //
 // Instant embedded-thumbnail preview plus optional high-resolution page-1 rendering
 // and on-demand WAV playback using the MuseScore command-line exporter.
 //
 // The embedded thumbnail is always the baseline: if MuseScore is not installed,
-// or any background render fails, the plugin continues to work as v1.
+// or any background render fails, the plugin continues to show the thumbnail.
 
 using System;
 using System.Collections.Generic;
