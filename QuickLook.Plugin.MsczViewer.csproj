@@ -1,0 +1,45 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- QuickLook itself targets .NET Framework 4.6.2; plugins should match. -->
+    <TargetFramework>net462</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <RootNamespace>QuickLook.Plugin.MsczViewer</RootNamespace>
+    <AssemblyName>QuickLook.Plugin.MsczViewer</AssemblyName>
+    <Platforms>AnyCPU</Platforms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyVersion>6.0.0.0</AssemblyVersion>
+    <FileVersion>6.0.0.0</FileVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+
+    <!-- Drop the build output straight into a folder you can zip up as the plugin. -->
+    <OutputPath>bin\$(Configuration)\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Provides IViewer / ContextObject. Add this via
+         Visual Studio > Manage NuGet Packages > search "QuickLook.Common" > Install,
+         or run: dotnet add package QuickLook.Common -->
+    <PackageReference Include="QuickLook.Common" Version="*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!--
+      QuickLook's classic PDF viewer is installed alongside QuickLook.
+      We reference the installed assembly directly so this plugin uses the
+      exact PdfViewerControl that is already present on the user's machine.
+    -->
+    <Reference Include="QuickLook.Plugin.PDFViewer">
+      <HintPath>$(LOCALAPPDATA)\Programs\QuickLook\QuickLook.Plugin\QuickLook.Plugin.PDFViewer\QuickLook.Plugin.PDFViewer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Needed for System.IO.Compression.ZipFile on .NET Framework. -->
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+
+</Project>
