@@ -1,4 +1,4 @@
-# QuickLook.Plugin.MsczViewer v6
+# QuickLook.Plugin.MsczViewer v1.0.0
 
 MuseScore `.mscz` preview plugin for QuickLook.
 
@@ -17,7 +17,7 @@ This version expects the classic PDF viewer plugin to be installed at:
 
 `%LOCALAPPDATA%\Programs\QuickLook\QuickLook.Plugin\QuickLook.Plugin.PDFViewer\QuickLook.Plugin.PDFViewer.dll`
 
-This is the PDF plugin you confirmed is installed. The project references that DLL directly at build time but does **not** copy or package it; QuickLook already supplies it at runtime.
+The project references that DLL directly at build time but does **not** copy or package it; QuickLook already supplies it at runtime.
 
 Build from PowerShell:
 
