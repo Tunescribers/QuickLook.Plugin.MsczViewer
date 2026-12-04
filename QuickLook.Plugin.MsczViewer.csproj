@@ -21,7 +21,7 @@
     <!-- Provides IViewer / ContextObject. Add this via
          Visual Studio > Manage NuGet Packages > search "QuickLook.Common" > Install,
          or run: dotnet add package QuickLook.Common -->
-    <PackageReference Include="QuickLook.Common" Version="*" />
+    <PackageReference Include="QuickLook.Common" Version="4.5.0" />
   </ItemGroup>
 
   <ItemGroup>
