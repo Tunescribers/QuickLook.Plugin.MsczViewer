@@ -8,8 +8,8 @@
     <AssemblyName>QuickLook.Plugin.MsczViewer</AssemblyName>
     <Platforms>AnyCPU</Platforms>
     <LangVersion>latest</LangVersion>
-    <AssemblyVersion>6.0.0.0</AssemblyVersion>
-    <FileVersion>6.0.0.0</FileVersion>
+    <AssemblyVersion>1.0.0</AssemblyVersion>
+    <FileVersion>1.0.0</FileVersion>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
 
     <!-- Drop the build output straight into a folder you can zip up as the plugin. -->
