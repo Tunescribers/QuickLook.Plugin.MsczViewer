@@ -2,8 +2,6 @@
 
 MuseScore `.mscz` preview plugin for QuickLook.
 
-## v6 changes
-
 - Uses QuickLook's classic `QuickLook.Plugin.PDFViewer.PdfViewerControl` directly.
 - MuseScore renders the complete score to PDF in the background.
 - The embedded MSCZ thumbnail remains the instant fallback while the PDF is rendered.
